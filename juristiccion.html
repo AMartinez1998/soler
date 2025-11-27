@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>header comun</title>
+    <style>
+      /* ===== Reset básico ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+    body {
+      line-height: 1.6;
+      color: #333;
+      background: #f8f8f8;
+    }
+    a {
+      text-decoration: none;
+    }
+    ul {
+      list-style: none;
+    }
+    
+        /* ===== NAV ===== */
+    .nav-curso {
+      width: 100%;
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: (255,255,255,0.15);
+      backdrop-filter: blur(15px);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+      
+    }
+    .nav-curso .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #111;
+    }
+    @media (max-width: 768px) {
+      .nav-curso {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        
+      }
+      .img-logo{
+  width: 20px;
+  height: 20px;
+}
+      
+      #boton-peque{
+        min-width: 65px;
+        background: linear-gradient(135deg, #6b5b95, #feb236);
+        text-align: center;
+      }
+      .nav-curso .logo {
+        font-size: 0.8rem;
+      }
+      .btn-cta {
+        padding: 6px 12px;
+        font-size: 0.9rem;
+      }
+      #boton-final {
+        max-width: 38%;
+      }
+      .contenedor-cards{
+        display: flex;
+        flex-direction: column;
+      }
+      .hero h1 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+    .contenedor-testimonios {
+    flex-direction: column;
+    align-items: center;
+  }
+  .testimonio-card {
+    width: 85%;
+    max-width: 320px;
+  }
+   
+  .btn-contacto {
+  display: inline-block;
+  color: #000;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: .25s;
+  border: 2px solid #000;
+  font-size: 14px;
+  min-width: 110px;
+}
+nav.nav-curso .nav-links {
+    display: none !important; /* fuerza que se oculte */
+  }
+
+    }
+     @media (max-width: 480px) {
+      .nav-curso {
+        padding: 8px 0px;
+        
+      }
+      .img-logo{
+  width: 10%;
+  height: 10%;
+}
+     
+      #boton-peque{
+        margin-left: 20px;
+      }
+      .nav-curso .logo {
+        font-size: 0.8rem;
+        margin-left: -10px;
+        
+      }
+      
+      .btn-cta {
+        padding: 4px;
+        font-size: 0.8rem;
+      }
+      .contenedor-cards{
+        display: flex;
+        flex-direction: column;
+      }
+      .btn-contacto {
+  display: inline-block;
+  color: #000;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: .25s;
+  border: 2px solid #000;
+  font-size: 11px;
+  min-width: 143px;
+  padding: 4px;
+}
+    }
+    @media (max-width: 320px) {
+      .nav-curso {
+        padding: 8px 0px;
+        
+      }
+      .img-logo{
+  max-width: 55px;
+  max-height: 55px;
+}
+      .nav-curso .logo {
+        font-size: 0.8rem;
+        margin-left: -28px;
+        
+      }
+      #boton-peque{
+        margin-left: 0px;
+      }
+      
+      .btn-cta {
+        padding: 4px;
+        font-size: 0.8rem;
+      }
+      .contenedor-cards{
+        display: flex;
+        flex-direction: column;
+      }
+      .btn-contacto {
+  display: inline-block;
+  color: #000;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: .25s;
+  border: 2px solid #000;
+  font-size: 11px;
+  min-width: 143px;
+  padding: 4px;
+}
+    }
+
+    .nav-curso {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* espacio inicial entre elementos */
+  padding: 18px 40px;
+  background: #ffffffcc;
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Empuja nav-links hacia el botón */
+.nav-curso .nav-links {
+  display: flex;
+  gap: 15px;       /* espacio entre links */
+  margin-left: auto; /* empuja los links hacia el final */
+}
+
+.nav-curso .nav-links a {
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-curso .nav-links a:hover {
+  color: #000;
+}
+
+.nav-curso .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #111;
+    }
+.btn-center {
+  text-align: center;
+}
+
+.btn-contacto {
+  display: inline-block;
+  padding: 6px 15px;
+  color: #000;
+  font-family: 'Montserrat', sans-serif;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: .25s;
+  border: 1.5px solid #000;
+}
+
+.btn-contacto:hover {
+  background: #e66000;
+  color: #fff;
+  
+}
+/* Empuja nav-links hacia el botón */
+.nav-curso .nav-links {
+  display: flex;
+  gap: 15px;       /* espacio entre links */
+  margin-left: auto; /* empuja los links hacia el final */
+}
+
+.nav-curso .nav-links a {
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-curso .nav-links a:hover {
+  color: #000;
+}
+.btn-cta {
+      background: #ff6b00;
+      color: white;
+      border-radius: 6px;
+      font-weight: 600;
+      box-shadow: 0 3px 10px rgba(255, 107, 0, 0.3);
+      transition: 0.25s;
+    }
+    .btn-cta:hover {
+      background: #fff;
+      color: #000;
+      outline: 2px solid #e66000;
+    }
+#boton-peque{
+        background: linear-gradient(135deg, #6b5b95, #feb236);
+      }
+
+      .img-logo{
+  width: 70px;
+  height: 70px;
+}
+    </style>
+</head>
+<body>
+    <!-- NAV -->
+  <nav class="nav-curso">
+    <div class="logo"><img class="img-logo" src="logo.webp" alt="Logo academia"></div>
+
+    <div class="btn-center">
+  <a href="mailto:infotalkspanisheu@gmail.com" class="btn-contacto">Contacta con nosotros</a>
+</div>
+    
+    <ul class="nav-links">
+      <li><a href="#contenido">Contenido del curso</a></li>
+      <li><a href="http://127.0.0.1:5500/index.html">Volver página</a></li>
+    </ul>
+    <a href="https://buy.stripe.com/test_6oU28sgARfKzaOtbxL8k800" class="btn-cta" id="boton-peque" target="_blank">Comprar</a>
+  </nav>
+
+<section id="jurisdiccion" style="padding: 40px 20px; background: #f8f8f8; max-width: 900px; margin: 0 auto;">
+  <h2>Jurisdicción y Ley Aplicable</h2>
+
+  <p>Los presentes términos y condiciones, así como el acceso y uso del sitio web <strong>Talkspanish.eu</strong>, se rigen por las leyes del país donde se encuentra registrada la empresa, respetando en todo momento la normativa de protección del consumidor aplicable en cada país donde se comercialice el curso.</p>
+
+  <h3>1. Ley aplicable</h3>
+  <p>El contrato de compraventa entre el usuario y <strong>Talkspanish</strong> se regirá por la legislación vigente de [España], que es donde la empresa tiene su sede legal, salvo que la ley imperativa del país del comprador establezca otra regulación aplicable para proteger sus derechos como consumidor.</p>
+
+  <h3>2. Tribunal competente</h3>
+  <p>En caso de cualquier conflicto, disputa o reclamación derivada del uso del sitio web, la compraventa de cursos o la interpretación de los presentes términos, las partes se someten a la jurisdicción de los tribunales competentes de [Ciudad, España]. No obstante, los consumidores ubicados en otros países tendrán derecho a acudir a los tribunales de su país de residencia si así lo establece la ley aplicable de protección al consumidor.</p>
+
+  <h3>3. Normativa de consumidores en cada país</h3>
+  <p>Al ofrecer cursos a usuarios en diferentes países, <strong>Talkspanish</strong> se compromete a respetar las leyes locales de protección al consumidor, incluyendo pero no limitándose a:</p>
+  <ul>
+    <li><strong>Unión Europea (RGPD y Directivas de consumo):</strong> derechos de desistimiento, acceso a la información y protección de datos personales.</li>
+    <li><strong>Estados Unidos (CCPA y leyes estatales de consumo):</strong> derechos de privacidad y protección de datos, derecho a saber qué información se recopila y a solicitar su eliminación.</li>
+    <li><strong>Reino Unido (UK Consumer Rights Act y Data Protection Act):</strong> derechos del consumidor, acceso y rectificación de datos, y seguridad de la información.</li>
+  </ul>
+
+  <h3>4. Limitaciones</h3>
+  <p>Estas condiciones no afectan los derechos legales que no se pueden excluir ni limitar según la legislación de cada país de residencia del consumidor. Cualquier disposición de los presentes términos que sea considerada nula o inaplicable no afectará la validez del resto del contenido.</p>
+
+  <h3>5. Contacto legal</h3>
+  <p>Para cualquier consulta relacionada con jurisdicción, ley aplicable o disputas legales, puedes escribir a <a href="mailto:infotalkspanisheu@gmail.com">infotalkspanisheu@gmail.com</a>.</p>
+
+  <p><em>Fecha de última actualización: 21 de noviembre de 2025</em></p>
+</section>
+
+
+
+
+
+
+
+  <!-- FOOTER -->
+ <footer style="background:#111; color:#fff; padding:60px 20px; font-family: 'Arial', sans-serif;">
+  <div style="max-width:800px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:center; gap:40px; text-align:center;">
+    
+    <!-- Información de la empresa -->
+    <div style="min-width:220px;">
+      <h3 style="color:#ff6b00;">infotalkspanisheu@gmail.com</h3>
+      <p>© 2026 Talkspanish. Todos los derechos reservados.</p>
+      <p>Email: <a href="mailto:info@talkspanish.eu" style="color:#fff; text-decoration:underline;">infotalkspanisheu@gmail.com</a></p>
+      <p>Teléfono: 6366967691</p>
+    </div>
+    
+    <!-- Enlaces legales -->
+    <div style="min-width:220px;">
+      <h3 style="color:#ff6b00;">Avisos Legales</h3>
+      <ul style="list-style:none; padding:0; line-height:1.8; font-size:12px;">
+        <li><a href="http://127.0.0.1:5500/avisolegal.html" style="color:#fff; text-decoration:underline;">Aviso Legal</a></li>
+        <li><a href="http://127.0.0.1:5500/propiedadintelectual.html" style="color:#fff; text-decoration:underline;">Propiedad Intelectual</a></li>
+        <li><a href="http://127.0.0.1:5500/condicionesventa.html" style="color:#fff; text-decoration:underline;">Condiciones de Venta</a></li>
+        <li><a href="http://127.0.0.1:5500/privacidad.html" style="color:#fff; text-decoration:underline;">Política de Privacidad y Cookies</a></li>
+        <li><a href="http://127.0.0.1:5500/juristiccion.html" style="color:#fff; text-decoration:underline;">Jurisdicción y Ley Aplicable</a></li>
+        <li><a href="http://127.0.0.1:5500/contanctolegal.html" style="color:#fff; text-decoration:underline;">Contacto Legal</a></li>
+      </ul>
+    </div>
+
+  </div>
+  <div style="text-align:center; margin-top:30px; font-size:0.85rem; color:#aaa;">
+    <p>Este sitio cumple con la normativa de protección de datos vigente (RGPD, CCPA y UK Data Protection Act).</p>
+  </div>
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

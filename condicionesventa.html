@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>header comun</title>
+    <style>
+      /* ===== Reset básico ===== */
+     * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+    body {
+      line-height: 1.6;
+      color: #333;
+      background: #f8f8f8;
+    }
+    a {
+      text-decoration: none;
+    }
+    ul {
+      list-style: none;
+    }
+    
+        /* ===== NAV ===== */
+    .nav-curso {
+      width: 100%;
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: (255,255,255,0.15);
+      backdrop-filter: blur(15px);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+      
+    }
+    .nav-curso .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #111;
+    }
+    @media (max-width: 768px) {
+      .nav-curso {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        
+      }
+      .img-logo{
+  width: 20px;
+  height: 20px;
+}
+      
+      #boton-peque{
+        min-width: 65px;
+        background: linear-gradient(135deg, #6b5b95, #feb236);
+        text-align: center;
+      }
+      .nav-curso .logo {
+        font-size: 0.8rem;
+      }
+      .btn-cta {
+        padding: 6px 12px;
+        font-size: 0.9rem;
+      }
+      #boton-final {
+        max-width: 38%;
+      }
+      .contenedor-cards{
+        display: flex;
+        flex-direction: column;
+      }
+      .hero h1 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+    .contenedor-testimonios {
+    flex-direction: column;
+    align-items: center;
+  }
+  .testimonio-card {
+    width: 85%;
+    max-width: 320px;
+  }
+   
+  .btn-contacto {
+  display: inline-block;
+  color: #000;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: .25s;
+  border: 2px solid #000;
+  font-size: 14px;
+  min-width: 110px;
+}
+nav.nav-curso .nav-links {
+    display: none !important; /* fuerza que se oculte */
+  }
+
+    }
+     @media (max-width: 480px) {
+      .nav-curso {
+        padding: 8px 0px;
+        
+      }
+      .img-logo{
+  width: 10%;
+  height: 10%;
+}
+     
+      #boton-peque{
+        margin-left: 20px;
+      }
+      .nav-curso .logo {
+        font-size: 0.8rem;
+        margin-left: -10px;
+        
+      }
+      
+      .btn-cta {
+        padding: 4px;
+        font-size: 0.8rem;
+      }
+      .contenedor-cards{
+        display: flex;
+        flex-direction: column;
+      }
+      .btn-contacto {
+  display: inline-block;
+  color: #000;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: .25s;
+  border: 2px solid #000;
+  font-size: 11px;
+  min-width: 143px;
+  padding: 4px;
+}
+    }
+    @media (max-width: 320px) {
+      .nav-curso {
+        padding: 8px 0px;
+        
+      }
+      .img-logo{
+  max-width: 55px;
+  max-height: 55px;
+}
+      .nav-curso .logo {
+        font-size: 0.8rem;
+        margin-left: -28px;
+        
+      }
+      #boton-peque{
+        margin-left: 0px;
+      }
+      
+      .btn-cta {
+        padding: 4px;
+        font-size: 0.8rem;
+      }
+      .contenedor-cards{
+        display: flex;
+        flex-direction: column;
+      }
+      .btn-contacto {
+  display: inline-block;
+  color: #000;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: .25s;
+  border: 2px solid #000;
+  font-size: 11px;
+  min-width: 143px;
+  padding: 4px;
+}
+    }
+
+    .nav-curso {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* espacio inicial entre elementos */
+  padding: 18px 40px;
+  background: #ffffffcc;
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Empuja nav-links hacia el botón */
+.nav-curso .nav-links {
+  display: flex;
+  gap: 15px;       /* espacio entre links */
+  margin-left: auto; /* empuja los links hacia el final */
+}
+
+.nav-curso .nav-links a {
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-curso .nav-links a:hover {
+  color: #000;
+}
+
+.nav-curso .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #111;
+    }
+.btn-center {
+  text-align: center;
+}
+
+.btn-contacto {
+  display: inline-block;
+  padding: 6px 15px;
+  color: #000;
+  font-family: 'Montserrat', sans-serif;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: .25s;
+  border: 1.5px solid #000;
+}
+
+.btn-contacto:hover {
+  background: #e66000;
+  color: #fff;
+  
+}
+/* Empuja nav-links hacia el botón */
+.nav-curso .nav-links {
+  display: flex;
+  gap: 15px;       /* espacio entre links */
+  margin-left: auto; /* empuja los links hacia el final */
+}
+
+.nav-curso .nav-links a {
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-curso .nav-links a:hover {
+  color: #000;
+}
+.btn-cta {
+      background: #ff6b00;
+      color: white;
+      border-radius: 6px;
+      font-weight: 600;
+      box-shadow: 0 3px 10px rgba(255, 107, 0, 0.3);
+      transition: 0.25s;
+    }
+    .btn-cta:hover {
+      background: #fff;
+      color: #000;
+      outline: 2px solid #e66000;
+    }
+#boton-peque{
+        background: linear-gradient(135deg, #6b5b95, #feb236);
+      }
+
+      .img-logo{
+  width: 70px;
+  height: 70px;
+}
+
+    </style>
+</head>
+<body>
+    <!-- NAV -->
+  <nav class="nav-curso">
+    <div class="logo"><img class="img-logo" src="logo.webp" alt="Logo academia"></div>
+
+    <div class="btn-center">
+  <a href="mailto:infotalkspanisheu@gmail.com" class="btn-contacto">Contacta con nosotros</a>
+</div>
+    
+    <ul class="nav-links">
+      <li><a href="#contenido">Contenido del curso</a></li>
+      <li><a href="http://127.0.0.1:5500/index.html">Volver página</a></li>
+    </ul>
+    <a href="https://buy.stripe.com/test_6oU28sgARfKzaOtbxL8k800" class="btn-cta" id="boton-peque" target="_blank">Comprar</a>
+  </nav>
+
+<section id="condiciones-venta" style="padding: 40px 20px; background: #fff; max-width: 900px; margin: 0 auto;">
+  <h2>Condiciones de Venta</h2>
+
+  <p>Las presentes condiciones regulan la compra de cursos y contenidos digitales ofrecidos por <strong>IdiomAcademy.eu</strong>. Al realizar una compra, aceptas todas las condiciones aquí indicadas.</p>
+
+  <h3>1. Métodos de Pago y Moneda</h3>
+  <ul>
+    <li>Todos los pagos se procesan de manera segura a través de plataformas externas como <strong>Stripe</strong> y <strong>PayPal</strong>.</li>
+    <li>La moneda de facturación será la indicada en el proceso de compra según el país de residencia del comprador.</li>
+    <li>Se aceptan tarjetas de crédito/débito y otros métodos de pago digitales autorizados por las plataformas mencionadas.</li>
+    <li>El acceso al curso se activará únicamente tras la confirmación del pago.</li>
+  </ul>
+
+  <h3>2. Precios, Impuestos y Facturación</h3>
+  <ul>
+    <li>Los precios indicados en el sitio web incluyen los impuestos aplicables según la legislación del país del comprador.</li>
+    <li>Los precios pueden estar sujetos a cambios, pero los usuarios que hayan completado la compra conservarán el precio vigente en el momento de la transacción.</li>
+    <li>Se emitirá una factura digital automáticamente tras la compra, enviada al correo proporcionado por el usuario.</li>
+  </ul>
+
+  <h3>3. Acceso al Curso</h3>
+  <ul>
+    <li>Una vez confirmado el pago, el usuario obtiene acceso al contenido del curso de manera inmediata.</li>
+    <li>El acceso es de por vida salvo situaciones extraordinarias (problemas técnicos o modificaciones legales que imposibiliten la entrega del curso).</li>
+    <li>El usuario puede acceder desde cualquier dispositivo compatible, con los datos de usuario creados al registrarse.</li>
+    <li>La plataforma se reserva el derecho de realizar actualizaciones, mejoras y modificaciones en el contenido, sin que ello implique obligación de compensación adicional.</li>
+  </ul>
+
+  <h3>4. Política de Devoluciones y Reembolsos</h3>
+  <ul>
+    <li>Debido a la naturaleza digital del contenido, no se aceptan devoluciones una vez el curso ha sido entregado y el acceso activado.</li>
+    <li>Se podrá solicitar reembolso únicamente en casos de problemas técnicos graves que impidan el acceso al contenido, previo contacto con <a href="mailto:infotalkspanisheu@gmail.com">infotalkspanisheu@gmail.com</a>.</li>
+    <li>El equipo técnico revisará y validará cada solicitud de reembolso antes de aprobarla.</li>
+    <li>Los reembolsos, cuando se concedan, se procesarán mediante el mismo método de pago utilizado para la compra, en un plazo máximo de 14 días hábiles.</li>
+  </ul>
+
+  <h3>5. Obligaciones del Comprador</h3>
+  <ul>
+    <li>El comprador se compromete a no compartir, vender, distribuir ni reproducir los contenidos del curso sin autorización expresa de <strong>IdiomAcademy.eu</strong>.</li>
+    <li>El usuario es responsable de mantener la confidencialidad de sus datos de acceso.</li>
+    <li>No se permite el uso del curso con fines comerciales distintos a los personales de aprendizaje.</li>
+    <li>En caso de infracción de estas obligaciones, IdiomAcademy.eu se reserva el derecho de bloquear el acceso del usuario y reclamar acciones legales si corresponde.</li>
+  </ul>
+
+  <h3>6. Legislación Aplicable y Jurisdicción</h3>
+  <p>Estas condiciones de venta se rigen por la legislación del país donde está registrada IdiomAcademy (por ejemplo España), pero respetando la normativa de consumidores de los países donde se realiza la compra. Para cualquier disputa, se someterá a los tribunales competentes de [Ciudad, País].</p>
+
+  <h3>7. Contacto</h3>
+  <p>Para cualquier consulta sobre las condiciones de venta, reembolsos o incidencias con el curso, puedes escribirnos a <a href="mailto:infotalkspanisheu@gmail.com">infotalkspanisheu@gmail.com</a>.</p>
+</section>
+
+  <!-- FOOTER -->
+ <footer style="background:#111; color:#fff; padding:60px 20px; font-family: 'Arial', sans-serif;">
+  <div style="max-width:800px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:center; gap:40px; text-align:center;">
+    
+    <!-- Información de la empresa -->
+    <div style="min-width:220px;">
+      <h3 style="color:#ff6b00;">infotalkspanisheu@gmail.com</h3>
+      <p>© 2026 Talkspanish. Todos los derechos reservados.</p>
+      <p>Email: <a href="mailto:infotalkspanisheu@gmail.com" style="color:#fff; text-decoration:underline;">infotalkspanisheu@gmail.com</a></p>
+      <p>Teléfono: 6366967691</p>
+    </div>
+    
+    <!-- Enlaces legales -->
+    <div style="min-width:220px;">
+      <h3 style="color:#ff6b00;">Avisos Legales</h3>
+      <ul style="list-style:none; padding:0; line-height:1.8; font-size:12px;">
+        <li><a href="http://127.0.0.1:5500/avisolegal.html" style="color:#fff; text-decoration:underline;">Aviso Legal</a></li>
+        <li><a href="http://127.0.0.1:5500/propiedadintelectual.html" style="color:#fff; text-decoration:underline;">Propiedad Intelectual</a></li>
+        <li><a href="http://127.0.0.1:5500/condicionesventa.html" style="color:#fff; text-decoration:underline;">Condiciones de Venta</a></li>
+        <li><a href="http://127.0.0.1:5500/privacidad.html" style="color:#fff; text-decoration:underline;">Política de Privacidad y Cookies</a></li>
+        <li><a href="http://127.0.0.1:5500/juristiccion.html" style="color:#fff; text-decoration:underline;">Jurisdicción y Ley Aplicable</a></li>
+        <li><a href="http://127.0.0.1:5500/contanctolegal.html" style="color:#fff; text-decoration:underline;">Contacto Legal</a></li>
+      </ul>
+    </div>
+
+  </div>
+  <div style="text-align:center; margin-top:30px; font-size:0.85rem; color:#aaa;">
+    <p>Este sitio cumple con la normativa de protección de datos vigente (RGPD, CCPA y UK Data Protection Act).</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
